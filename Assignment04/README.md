@@ -1,4 +1,4 @@
-# Assignment X: LoRA Fine-Tuning (along with MLflow and Optuna)
+# Assignment 04: LoRA Fine-Tuning (along with MLflow and Optuna)
 
 (Financial news sentiment classifier with champion/challenger promotion)
 
@@ -21,7 +21,7 @@ flowchart LR
 ## Project content tree
 
 ```text
-AssignmentX/
+Assignment04/
 ├── assets/                 # screenshots used in readme
 ├── benchmark.py            # fetch marketaux news and evaluates base finbert to get the baseline
 ├── train.py                # optuna search, final fine-tuning, benchmark eval and champion promotion
