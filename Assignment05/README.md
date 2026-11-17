@@ -20,6 +20,9 @@ Here's how the pieces connect:
 > [!IMPORTANT]  
 > I use [uv](https://docs.astral.sh/uv/getting-started/installation/) instead of pip.
 
+> [!TIP]  
+> `uv sync` installs the lightweight CPU-only version of PyTorch instead of regular PyTorch. Since headline inference is lightweight and doesn't need a GPU, this avoids downloading ~2.5 GB of unnecessary NVIDIA/CUDA packages.
+
 ```bash
 git clone https://github.com/aayamrajshakya/ie7374-mlops.git
 cd ie7374-mlops/Assignment05
