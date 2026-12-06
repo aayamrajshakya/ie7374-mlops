@@ -20,6 +20,8 @@ Assignment06/
 ├── app.py                      # streamlit dashboard and embedded evidently report
 ├── monitor.py                  # finnhub fetcher, sentiment inference, and drift report
 ├── pyproject.toml              # project dependencies (uv)
+├── reports/
+│   └── drift_report.html       # generated interactive evidently HTML report
 └── uv.lock                     # locked dependency versions
 ```
 
@@ -43,7 +45,7 @@ CLI:
 uv run python monitor.py --tickers NVDA MSFT AAPL
 uv run python monitor.py --simulate-drift
 ```
-Outputs the report to `reports/drift_report.html`.
+Outputs the report to [`reports/drift_report.html`](reports/drift_report.html) (a sample report is already included in the repo).
 
 ---
 
@@ -60,3 +62,8 @@ Outputs the report to `reports/drift_report.html`.
 In the report above, Evidently compares the current batch (red) against the `reference_news.csv` baseline (gray):
 - **Confidence shift (top):** On the baseline news, model confidence was spread between `0.83` and `0.95` (`mean: 0.90`, `std: 0.03`). On the sample bearish headlines, every prediction clustered at `1.00` (`mean: 1.00`, `std: 0.00`), showing up as a single red spike on the histogram.
 - **Dataset Drift (bottom):** Evidently tests all `5` monitored columns (`ticker`, `headline_length`, `word_count`, `sentiment`, and `confidence`) for distribution shifts. Because `5` out of `5` columns drifted (`1.0` share of drifted columns vs. the `0.5` threshold), **Dataset Drift is detected**, meaning both the incoming text characteristics (input/covariate drift) and the model's outputs (prediction drift) have shifted enough from the baseline to warrant investigation or retraining.
+
+### Data Drift Summary Table
+![Data Drift Summary](assets/data_drift_summary.png)
+
+*Column-by-column breakdown from [`reports/drift_report.html`](reports/drift_report.html) showing the reference vs. current distributions alongside each statistical test (`K-S p_value` for numerical columns and `chi-square p_value` for categorical columns).*
