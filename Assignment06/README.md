@@ -66,4 +66,4 @@ In the report above, Evidently compares the current batch (red) against the `ref
 ### Data Drift Summary Table
 ![Data Drift Summary](assets/data_drift_summary.png)
 
-*Column-by-column breakdown from [`reports/drift_report.html`](reports/drift_report.html) showing the reference vs. current distributions alongside each statistical test (`K-S p_value` for numerical columns and `chi-square p_value` for categorical columns).*
+*Column-by-column breakdown from [`reports/drift_report.html`](reports/drift_report.html) showing the reference vs. current distributions alongside each statistical test (`K-S p_value` for numerical columns and `chi-square p_value` for categorical columns). Since Drift Score is a p-value, any score below `0.05` flags drift (so `0` means the shift is statistically strongest, not zero drift).*
