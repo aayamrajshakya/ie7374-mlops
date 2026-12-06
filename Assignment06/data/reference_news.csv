@@ -1,0 +1,25 @@
+ticker,headline,headline_length,word_count,sentiment,confidence
+NVDA,NVIDIA posts record quarterly data center revenue driven by AI chip demand,69,11,positive,0.9512
+NVDA,NVIDIA partners with cloud providers to expand next-generation GPU clusters,72,10,positive,0.9245
+NVDA,Analysts raise NVIDIA price targets ahead of upcoming earnings report,65,10,positive,0.9104
+NVDA,NVIDIA schedules annual developer conference keynote for next month,64,9,neutral,0.8831
+NVDA,NVIDIA releases updated CUDA toolkit for enterprise AI developers,62,9,neutral,0.8615
+NVDA,Supply constraints slightly delay shipments of newest NVIDIA server racks,69,10,negative,0.8920
+NVDA,NVIDIA stock trades steady as semiconductor sector digests macro data,66,10,neutral,0.8442
+NVDA,Major automakers adopt NVIDIA DRIVE platform for autonomous fleet testing,70,10,positive,0.9033
+MSFT,Microsoft cloud Azure revenue grows 31 percent year over year,59,10,positive,0.9467
+MSFT,Microsoft expands enterprise Copilot adoption across Fortune 500 firms,65,9,positive,0.9188
+MSFT,Microsoft announces quarterly dividend payable to shareholders in June,66,9,neutral,0.9012
+MSFT,Microsoft faces European antitrust questions over Teams bundling practices,69,9,negative,0.9145
+MSFT,Microsoft opens new regional data center hub to support AI workloads,67,11,positive,0.9056
+MSFT,Microsoft updates Windows security patches for enterprise administrators,66,8,neutral,0.8790
+MSFT,Microsoft gaming division reports flat hardware sales in third quarter,66,10,negative,0.8674
+MSFT,Microsoft completes integration of enterprise AI security tools,60,8,positive,0.8891
+AAPL,Apple iPhone sales exceed expectations in North America and Europe,63,10,positive,0.9410
+AAPL,Apple services segment reaches all-time high quarterly revenue milestone,68,9,positive,0.9382
+AAPL,Apple schedules hardware product announcement event for September,60,8,neutral,0.9125
+AAPL,Apple faces softer smartphone demand in competitive Asian markets,64,9,negative,0.9231
+AAPL,Apple rolls out software update with battery optimization improvements,66,9,neutral,0.8540
+AAPL,Apple expands retail store presence in emerging metropolitan regions,64,9,positive,0.8977
+AAPL,Regulatory review delays Apple payment feature launch in Europe,61,9,negative,0.9088
+AAPL,Apple maintains steady gross margins despite component cost fluctuations,68,9,neutral,0.8319

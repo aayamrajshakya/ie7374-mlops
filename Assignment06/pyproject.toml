@@ -1,0 +1,23 @@
+[project]
+name = "assignment06"
+version = "0.1.0"
+description = "Financial News Sentiment & Data Drift Monitoring with Evidently AI"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "evidently>=0.7.0",
+    "httpx>=0.28.0",
+    "pandas>=2.2.0,<3.0.0",
+    "protobuf>=4.25.0",
+    "sentencepiece>=0.2.0",
+    "streamlit>=1.60.0",
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }

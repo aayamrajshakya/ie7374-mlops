@@ -12,7 +12,8 @@ Assignments/
 ├── 02/   # Experiment Tracking: Model versioning, hyperparameter tuning, and metric logging with MLflow
 ├── 03/   # Pipeline Orchestration: Containerized workflows and scheduled DAGs with Apache Airflow & Docker
 ├── 04/   # LoRA Fine-Tuning: Hyperparameter optimization, benchmark evaluation, and champion promotion with Optuna & MLflow
-└── 05/   # Model Serving: Financial news sentiment classification using FinBERT, FastAPI & Streamlit
+├── 05/   # Model Serving: Financial news sentiment classification using FinBERT, FastAPI & Streamlit
+└── 06/   # Drift Monitoring: Financial news data and sentiment drift monitoring using Evidently AI & Streamlit
 ```
 
 
